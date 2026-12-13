@@ -1,0 +1,17 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+dataset/
+media/
+*.sqlite
+*.zip
+*.csv
+log.txt
+agent-trace/
+*.jsonl
+.vscode/
+credentials.json
+auth.json
